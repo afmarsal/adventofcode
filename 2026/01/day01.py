@@ -27,10 +27,8 @@ def part1(filename):
 
 def part2(filename):
     scan = get_lines(filename)
-    c = Counter(scan)
-    for k, v in c.items():
-        c[k] = 100000 - v
-    r = math.prod(list(zip(*c.most_common(3)))[0])
+    least_common = Counter(scan).most_common()[:-4:-1]
+    r = math.prod(list(zip(*least_common))[0])
     return r
 
 
