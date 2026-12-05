@@ -66,4 +66,4 @@ class TestPart2(unittest.TestCase):
         self.assertEqual(196, part2('sample2.txt'))
 
     def test_input(self):
-        self.assertEqual(-2, part2('input.txt'))
+        self.assertEqual(1929, part2('input.txt'))
