@@ -59,9 +59,8 @@ def part1(filename):
 
 def part2(filename):
     scan = get_lines(filename)
-    least_common = Counter(scan).most_common()[:-4:-1]
-    r = math.prod(list(zip(*least_common))[0])
-    return r
+    scan2 = "".join(scan)
+    return process1(scan2)
 
 
 class TestPart1(unittest.TestCase):
@@ -74,7 +73,7 @@ class TestPart1(unittest.TestCase):
 
 class TestPart2(unittest.TestCase):
     def test_sample(self):
-        self.assertEqual(193050, part2('sample.txt'))
+        self.assertEqual(16, part2('sample2.txt'))
 
     def test_input(self):
-        self.assertEqual(67156852, part2('input.txt'))
+        self.assertEqual(1738, part2('input.txt'))
